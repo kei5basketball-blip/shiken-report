@@ -1,0 +1,130 @@
+{
+  "schema": "shiken-report/1",
+  "updatedAt": "2026-12-11T17:15:00+09:00",
+  "updatedBy": "muse",
+  "courses": [
+    {
+      "id": "c-nihonshi-gaisetsu",
+      "name": "日本史概説",
+      "teacher": "佐藤雄介先生",
+      "color": "#e11d48",
+      "credits": 2
+    },
+    {
+      "id": "c-ongakushi",
+      "name": "音楽史Ⅱ",
+      "teacher": "豊永聡美先生",
+      "color": "#2563eb",
+      "credits": 2
+    },
+    {
+      "id": "c-keizaigaku",
+      "name": "経済学",
+      "teacher": "前野高章先生",
+      "color": "#059669",
+      "credits": 2
+    },
+    {
+      "id": "c-nihonshi",
+      "name": "日本史",
+      "teacher": "中込律子先生",
+      "color": "#d97706",
+      "credits": 2
+    },
+    {
+      "id": "c-shinrigaku",
+      "name": "心理学ⅡC",
+      "teacher": "桑名俊徳先生",
+      "color": "#7c3aed",
+      "credits": 2
+    },
+    {
+      "id": "c-shizen-chirigaku",
+      "name": "自然地理学",
+      "teacher": "元木理寿先生",
+      "color": "#0891b2",
+      "credits": 2
+    }
+  ],
+  "exams": [
+    {
+      "id": "e-nihonshi-gaisetsu-20261218",
+      "courseId": "c-nihonshi-gaisetsu",
+      "title": "期末試験（期間外）",
+      "date": "2026-12-18",
+      "time": "08:45",
+      "location": "西5-303（通常教室の見込み）",
+      "scope": "",
+      "status": "planned",
+      "score": null,
+      "maxScore": 100,
+      "notes": "1限、試験時間105分。持込は授業中に説明された通り。"
+    },
+    {
+      "id": "e-ongakushi-20261222",
+      "courseId": "c-ongakushi",
+      "title": "期末試験（期間外）",
+      "date": "2026-12-22",
+      "time": "08:45",
+      "location": "北1-401（通常教室の見込み）",
+      "scope": "",
+      "status": "planned",
+      "score": null,
+      "maxScore": 100,
+      "notes": "1限、試験時間80分。持込自由（通信機器を除く）。"
+    },
+    {
+      "id": "e-keizaigaku-20261222",
+      "courseId": "c-keizaigaku",
+      "title": "期末試験（期間外）",
+      "date": "2026-12-22",
+      "time": "10:40",
+      "location": "中央-401（通常教室の見込み）",
+      "scope": "",
+      "status": "planned",
+      "score": null,
+      "maxScore": 100,
+      "notes": "2限、試験時間80分。持込不可。同日、経済学リポート提出期限。"
+    },
+    {
+      "id": "e-nihonshi-20270119",
+      "courseId": "c-nihonshi",
+      "title": "期末試験（期間内）",
+      "date": "2027-01-19",
+      "time": "13:15",
+      "location": "西1-101",
+      "scope": "",
+      "status": "planned",
+      "score": null,
+      "maxScore": 100,
+      "notes": "3限、試験時間90分。持込：授業時配付資料・自筆ノート可。"
+    },
+    {
+      "id": "e-shinrigaku-20270120",
+      "courseId": "c-shinrigaku",
+      "title": "期末試験（期間内）",
+      "date": "2027-01-20",
+      "time": "13:15",
+      "location": "西2-401",
+      "scope": "",
+      "status": "planned",
+      "score": null,
+      "maxScore": 100,
+      "notes": "3限、試験時間90分。持込：ノート（プリントアウト可）・Moodle資料の紙印刷のみ。電子機器不可。"
+    },
+    {
+      "id": "e-shizen-chirigaku-20270122",
+      "courseId": "c-shizen-chirigaku",
+      "title": "期末試験（期間内）",
+      "date": "2027-01-22",
+      "time": "13:15",
+      "location": "中央-401",
+      "scope": "",
+      "status": "planned",
+      "score": null,
+      "maxScore": 100,
+      "notes": "3限、試験時間90分。持込不可。"
+    }
+  ],
+  "reports": []
+}
