@@ -1,6 +1,6 @@
 {
   "schema": "shiken-report/1",
-  "updatedAt": "2026-12-11T17:15:00+09:00",
+  "updatedAt": "2026-12-11T17:12:00+09:00",
   "updatedBy": "muse",
   "courses": [
     {
@@ -126,5 +126,42 @@
       "notes": "3限、試験時間90分。持込不可。"
     }
   ],
-  "reports": []
+  "reports": [
+    {
+      "id": "r-keizaigaku-report-20261222",
+      "courseId": "c-keizaigaku",
+      "title": "経済学リポート課題（国際経済の記事要約＋意見）",
+      "due": "2026-12-22",
+      "dueTime": "",
+      "length": "約1,200字",
+      "format": "",
+      "status": "todo",
+      "progress": 0,
+      "submitUrl": "",
+      "grade": "",
+      "notes": "国際経済に関する記事を要約し、自分の意見を述べる。同日、音楽史Ⅱ・経済学の試験あり。",
+      "tasks": [
+        {
+          "id": "t-keizai-1",
+          "text": "記事を選ぶ",
+          "done": false
+        },
+        {
+          "id": "t-keizai-2",
+          "text": "要約を書く",
+          "done": false
+        },
+        {
+          "id": "t-keizai-3",
+          "text": "意見を書く",
+          "done": false
+        },
+        {
+          "id": "t-keizai-4",
+          "text": "提出する",
+          "done": false
+        }
+      ]
+    }
+  ]
 }
